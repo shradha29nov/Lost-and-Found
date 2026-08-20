@@ -321,11 +321,42 @@ button, input, select, textarea {
 .brand-logo {
   display: flex;
   align-items: center;
+  gap: 12px;
+  text-decoration: none;
 }
 
 .logo-image {
   height: 52px;
   width: auto;
+  object-fit: contain;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform var(--trans-fast);
+}
+
+.brand-logo:hover .logo-image {
+  transform: scale(1.04);
+}
+
+.brand-text-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-title {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--navy-900);
+  line-height: 1.1;
+  letter-spacing: 0.5px;
+}
+
+.brand-subtitle {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--sky-600);
+  letter-spacing: 0.3px;
 }
 
 .desktop-nav {
@@ -2104,6 +2135,19 @@ button, input, select, textarea {
   margin-bottom: 18px;
 }
 
+.drawer-brand-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.drawer-logo-img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
 .drawer-close-btn {
   background: var(--bg-subtle);
   border: none;
@@ -2203,24 +2247,38 @@ button, input, select, textarea {
   gap: 40px;
 }
 
-.footer-logo {
-  height: 48px;
+.footer-brand-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
   margin-bottom: 14px;
 }
 
+.footer-logo-img {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+  background: #FFFFFF;
+  padding: 3px;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
 .footer-portal-title {
-  font-size: 1.15rem;
+  font-size: 1.18rem;
   font-weight: 800;
   color: #FFFFFF;
+  letter-spacing: 0.5px;
+  line-height: 1.15;
 }
 
 .footer-portal-sub {
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   color: var(--sky-400);
   text-transform: uppercase;
-  letter-spacing: 0.6px;
+  letter-spacing: 0.5px;
   display: block;
-  margin-bottom: 12px;
+  font-weight: 600;
 }
 
 .footer-desc {
