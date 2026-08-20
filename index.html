@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BBD University Lost & Found & Student Grievance Portal | Babu Banarasi Das University</title>
+  <meta name="description" content="Official Central Lost & Found and Student Grievance Resolution Portal for Babu Banarasi Das University (BBDU), Lucknow. Fast, secure, and transparent campus item recovery.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. TOP UTILITY BAR
+       ========================================================================= -->
+  <div class="top-utility-bar" id="top-utility-bar">
+    <div class="container">
+      <div class="top-bar-inner">
+        <div class="top-bar-left">
+          <span class="portal-badge-pill"><i class="fa-solid fa-shield-halved"></i> Official BBD Campus Portal</span>
+          <span class="univ-loc-text"><i class="fa-solid fa-location-dot"></i> Ayodhya Road, Lucknow, UP - 226028</span>
+        </div>
+        <div class="top-bar-right">
+          <a href="tel:+915226196111" class="top-link"><i class="fa-solid fa-phone"></i> Security Desk: +91 522 6196111</a>
+          <span class="top-divider">|</span>
+          <a href="mailto:proctor@bbdu.ac.in" class="top-link"><i class="fa-solid fa-envelope"></i> proctor@bbdu.ac.in</a>
+          <span class="top-divider">|</span>
+          <a href="#track-complaint" id="nav-track-btn" class="top-link"><i class="fa-solid fa-magnifying-glass"></i> Track Grievance</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       2. MAIN STICKY NAVBAR
+       ========================================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <nav class="nav-container">
+        <a href="#home" class="brand-logo" title="BBD University Portal Home">
+          <img src="bbd-logo.svg" alt="BBD University Logo" class="logo-image" onerror="this.src='bbd-logo-white.svg'">
+        </a>
+
+        <div class="desktop-nav">
+          <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#search-and-filter" class="nav-link">Live Feed</a></li>
+            <li><a href="#schools-section" class="nav-link">Departments</a></li>
+            <li><a href="#report-lost" class="nav-link">Report Lost</a></li>
+            <li><a href="#report-found" class="nav-link">Report Found</a></li>
+            <li><a href="#complaint-section" class="nav-link">Grievance</a></li>
+            <li><a href="#guidelines-section" class="nav-link">Safety</a></li>
+            <li><a href="#contact-section" class="nav-link">Proctor Office</a></li>
+          </ul>
+        </div>
+
+        <div class="header-action-group">
+          <a href="#report-lost" class="btn btn-primary-report"><i class="fa-solid fa-circle-plus"></i> Post Report</a>
+          <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open Navigation Menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div class="drawer-header">
+      <img src="bbd-logo.svg" alt="BBD Logo" style="height:36px;">
+      <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="#home" class="drawer-link active"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="#search-and-filter" class="drawer-link"><i class="fa-solid fa-list-ul"></i> Live Items Feed</a></li>
+      <li><a href="#schools-section" class="drawer-link"><i class="fa-solid fa-building-columns"></i> Schools & Blocks</a></li>
+      <li><a href="#report-lost" class="drawer-link"><i class="fa-solid fa-triangle-exclamation"></i> Report Lost Belonging</a></li>
+      <li><a href="#report-found" class="drawer-link"><i class="fa-solid fa-hand-holding-heart"></i> Report Found Item</a></li>
+      <li><a href="#complaint-section" class="drawer-link"><i class="fa-solid fa-file-shield"></i> Student Grievance Portal</a></li>
+      <li><a href="#track-complaint" class="drawer-link"><i class="fa-solid fa-magnifying-glass"></i> Track Complaint Status</a></li>
+      <li><a href="#locations-section" class="drawer-link"><i class="fa-solid fa-map-location-dot"></i> Campus Recovery Desks</a></li>
+      <li><a href="#guidelines-section" class="drawer-link"><i class="fa-solid fa-shield-halved"></i> Safety & Protocol</a></li>
+      <li><a href="#contact-section" class="drawer-link"><i class="fa-solid fa-phone"></i> Emergency & Proctor</a></li>
+    </ul>
+    <div class="drawer-footer">
+      <a href="#report-lost" class="btn btn-navy-solid w-full btn-sm"><i class="fa-solid fa-bullhorn"></i> File Report Now</a>
+    </div>
+  </aside>
+
+  <!-- =========================================================================
+       3. HERO SECTION
+       ========================================================================= -->
+  <section class="hero-section" id="home">
+    <div class="hero-bg-media">
+      <img src="photo-1540575467063-178a50c2df87" alt="BBD University Campus" class="hero-bg-img" onerror="this.src='https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1600&auto=format&fit=crop&q=80'">
+      <div class="hero-navy-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content-wrapper">
+        <div class="hero-badge-ribbon">
+          <span class="pulse-indicator"></span>
+          <span>BBD University Central Student Assistance Network</span>
+        </div>
+        <h1 class="hero-main-title">Lost Something on Campus? We're Here to Help.</h1>
+        <p class="hero-tagline">Central Lost & Found, Property Custody & Student Grievance Portal</p>
+        <p class="hero-lead-text">
+          A centralized, secure, and proctor-verified platform for students, faculty, and campus security across all BBD University schools to report, locate, and claim misplaced belongings swiftly.
+        </p>
+
+        <div class="hero-cta-buttons">
+          <a href="#report-lost" class="btn btn-hero-lost"><i class="fa-solid fa-circle-exclamation"></i> Report Lost Item</a>
+          <a href="#report-found" class="btn btn-hero-found"><i class="fa-solid fa-hand-holding-heart"></i> Report Found Item</a>
+          <a href="#complaint-section" class="btn btn-hero-complaint"><i class="fa-solid fa-file-shield"></i> File Grievance</a>
+        </div>
+
+        <!-- Hero Search Bar -->
+        <div class="hero-search-container">
+          <form id="hero-search-form" class="hero-search-box">
+            <i class="fa-solid fa-magnifying-glass hero-search-icon"></i>
+            <input type="text" id="hero-search-input" placeholder="Search by item name, department, library, roll number tag..." autocomplete="off">
+            <button type="submit" class="btn-hero-search-btn">Search Campus</button>
+          </form>
+
+          <div class="search-quick-tags">
+            <span><i class="fa-solid fa-bolt text-accent"></i> Popular Searches:</span>
+            <button type="button" class="quick-tag-pill" data-keyword="ID Card">ID Card</button>
+            <button type="button" class="quick-tag-pill" data-keyword="Calculator">Casio Calculator</button>
+            <button type="button" class="quick-tag-pill" data-keyword="Wallet">Wallet</button>
+            <button type="button" class="quick-tag-pill" data-keyword="Charger">Laptop Charger</button>
+            <button type="button" class="quick-tag-pill" data-keyword="Keys">Keys</button>
+            <button type="button" class="quick-tag-pill" data-keyword="Airdopes">Earbuds</button>
+            <button type="button" class="quick-tag-pill" data-keyword="Backpack">Backpack</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       4. QUICK ACTIONS SECTION
+       ========================================================================= -->
+  <section class="section bg-subtle" style="padding: 60px 0;">
+    <div class="container">
+      <div class="quick-actions-grid">
+        <a href="#search-and-filter" class="quick-action-card card-find">
+          <div class="quick-card-icon-wrap"><i class="fa-solid fa-magnifying-glass"></i></div>
+          <span class="action-mini-tag">Directory Feed</span>
+          <h3 class="quick-card-title">Browse Active Feed</h3>
+          <p class="quick-card-desc">Inspect all recently reported lost and found valuables logged across 10 campus departments.</p>
+          <div class="quick-card-foot">Search Feed &rarr;</div>
+        </a>
+
+        <a href="#report-lost" class="quick-action-card card-lost">
+          <div class="quick-card-icon-wrap"><i class="fa-solid fa-circle-exclamation"></i></div>
+          <span class="action-mini-tag">Student Assistance</span>
+          <h3 class="quick-card-title">Report Lost Belonging</h3>
+          <p class="quick-card-desc">Submit high-priority notifications to campus guards, library desks, and proctorial monitors.</p>
+          <div class="quick-card-foot" style="color:var(--lost-red);">Create Lost Report &rarr;</div>
+        </a>
+
+        <a href="#report-found" class="quick-action-card card-found">
+          <div class="quick-card-icon-wrap"><i class="fa-solid fa-hand-holding-heart"></i></div>
+          <span class="action-mini-tag">Good Samaritan</span>
+          <h3 class="quick-card-title">Deposit / Report Found</h3>
+          <p class="quick-card-desc">Log recovered items deposited at university security cabins or department front desks.</p>
+          <div class="quick-card-foot">Submit Found Item &rarr;</div>
+        </a>
+
+        <a href="#complaint-section" class="quick-action-card card-complaint">
+          <div class="quick-card-icon-wrap"><i class="fa-solid fa-scale-balanced"></i></div>
+          <span class="action-mini-tag">Grievance Cell</span>
+          <h3 class="quick-card-title">Student Complaints</h3>
+          <p class="quick-card-desc">File official escalations, uncooperative security custody disputes, or suspicious claims.</p>
+          <div class="quick-card-foot" style="color:var(--gold-500);">Open Grievance Desk &rarr;</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. LIVE SEARCH & FILTER REPOSITORY
+       ========================================================================= -->
+  <section class="section" id="search-and-filter">
+    <div class="container">
+      <div class="section-title-header text-center">
+        <span class="section-tag"><i class="fa-solid fa-satellite-dish"></i> Live Campus Repository</span>
+        <h2 class="section-heading">Active Lost & Found Feed</h2>
+        <p class="section-subheading">Filter verified reports by department, location, category, or status to instantly locate your items.</p>
+      </div>
+
+      <!-- Filter Console Card -->
+      <div class="filter-console-card">
+        <div class="filter-grid-row">
+          <div class="filter-group">
+            <label for="filter-keyword"><i class="fa-solid fa-magnifying-glass text-accent"></i> Search Keywords</label>
+            <input type="text" id="filter-keyword" class="filter-input" placeholder="e.g. ID card, Casio, Wildcraft, Blue...">
+          </div>
+
+          <div class="filter-group">
+            <label for="filter-type"><i class="fa-solid fa-tag text-accent"></i> Report Type</label>
+            <select id="filter-type" class="filter-input">
+              <option value="all">All Types (Lost & Found)</option>
+              <option value="lost">Lost Belongings</option>
+              <option value="found">Found Items</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filter-category"><i class="fa-solid fa-layer-group text-accent"></i> Category</label>
+            <select id="filter-category" class="filter-input">
+              <option value="all">All Categories</option>
+              <option value="ID Cards">ID Cards & Passes</option>
+              <option value="Electronics">Electronics & Gadgets</option>
+              <option value="Laptop / Chargers">Laptop / Chargers</option>
+              <option value="Accessories">Accessories & Wallets</option>
+              <option value="Bags">Bags & Backpacks</option>
+              <option value="Keys">Keys & Keychains</option>
+              <option value="Books / Notes">Books & Practical Files</option>
+              <option value="Other">Other Items</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filter-school"><i class="fa-solid fa-building-columns text-accent"></i> BBD School / Dept</label>
+            <select id="filter-school" class="filter-input">
+              <option value="all">All Schools / Departments</option>
+              <option value="School of Engineering">School of Engineering</option>
+              <option value="School of Computer Applications">School of Computer Applications</option>
+              <option value="School of Management">School of Management</option>
+              <option value="School of Pharmacy">School of Pharmacy</option>
+              <option value="School of Law">School of Legal Studies (Law)</option>
+              <option value="School of Dental Sciences">School of Dental Sciences</option>
+              <option value="School of Architecture & Planning">School of Architecture & Planning</option>
+              <option value="School of Basic Sciences">School of Basic Sciences</option>
+              <option value="School of Humanities">School of Humanities</option>
+              <option value="Other Departments">Other Departments & Central Admin</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filter-location"><i class="fa-solid fa-location-dot text-accent"></i> Campus Location</label>
+            <select id="filter-location" class="filter-input">
+              <option value="all">All Campus Locations</option>
+              <option value="Library">Central Library</option>
+              <option value="Canteen">Central Canteen & Nescafe</option>
+              <option value="Block A">Engineering Block A</option>
+              <option value="Block B">Management Block B</option>
+              <option value="Block C">Computer Block C</option>
+              <option value="Block D">Law & Pharmacy Block D</option>
+              <option value="Sports">Sports Complex / Ground</option>
+              <option value="Auditorium">Main Auditorium</option>
+              <option value="Parking">Student Parking / Gate</option>
+              <option value="Hostel">Boys & Girls Hostels</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-actions-row">
+          <span class="results-count-pill" id="results-count-badge">Showing Active Reports</span>
+          <button type="button" class="btn btn-outline-navy btn-sm" id="btn-reset-filters">
+            <i class="fa-solid fa-rotate-left"></i> Reset All Filters
+          </button>
+        </div>
+      </div>
+
+      <!-- Items Grid Output -->
+      <div class="items-cards-grid" id="items-cards-grid">
+        <!-- Rendered dynamically by App.renderItems() -->
+      </div>
+
+      <!-- Empty State Card -->
+      <div class="empty-state-card hidden" id="empty-state-box">
+            <button type="button" class="quick-tag-pill" data-keyword="Charger">Laptop Charger</button>
+            <button type="button" class="quick-tag-pill" data-keyword="Earbuds">Earbuds</button>
+          </div>
+        </div>
+
+        <!-- Hero Quick Action CTAs -->
+        <div class="hero-cta-buttons">
+          <a href="#report-lost" class="btn btn-navy-outline"><i class="fa-solid fa-triangle-exclamation"></i> I Lost Something</a>
+          <a href="#report-found" class="btn btn-accent-solid"><i class="fa-solid fa-hand-holding-heart"></i> I Found Something</a>
+          <a href="#complaint-section" class="btn btn-subtle-white"><i class="fa-solid fa-file-shield"></i> File Grievance</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       4. CAMPUS STATS BAR (DIVERSIFIED)
+       ========================================================================= -->
+  <section class="stats-ribbon-section">
+    <div class="container">
+      <div class="stats-ribbon-grid">
+        <div class="stat-ribbon-card">
+          <div class="stat-icon-wrap"><i class="fa-solid fa-box-archive"></i></div>
+          <div class="stat-info">
+            <h3 class="stat-value" id="bar-stat-total">1,480+</h3>
+            <p class="stat-sub">Total Items Registered</p>
+          </div>
+        </div>
+        <div class="stat-ribbon-card">
+          <div class="stat-icon-wrap icon-green"><i class="fa-solid fa-circle-check"></i></div>
+          <div class="stat-info">
+            <h3 class="stat-value" id="bar-stat-returned">1,392</h3>
+            <p class="stat-sub">Handed Over to Owners</p>
+          </div>
+        </div>
+        <div class="stat-ribbon-card">
+          <div class="stat-icon-wrap icon-blue"><i class="fa-solid fa-building-columns"></i></div>
+          <div class="stat-info">
+            <h3 class="stat-value">10+</h3>
+            <p class="stat-sub">BBD Schools Covered</p>
+          </div>
+        </div>
+        <div class="stat-ribbon-card">
+          <div class="stat-icon-wrap icon-amber"><i class="fa-solid fa-user-shield"></i></div>
+          <div class="stat-info">
+            <h3 class="stat-value">24/7</h3>
+            <p class="stat-sub">Chief Proctor Oversight</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. EMERGENCY BROADCAST BANNER
+       ========================================================================= -->
+  <section class="alert-banner-section">
+    <div class="container">
+      <div class="alert-banner-box">
+        <div class="alert-banner-left">
+          <span class="alert-badge"><i class="fa-solid fa-bell"></i> NOTICE</span>
+          <p class="alert-message">
+            <strong>Mid-Term Examination Alert:</strong> Misplaced admit cards and student smart IDs deposited at Dr. Akhilesh Das Gupta Central Library desk are prioritized for immediate same-day handover upon roll number verification.
+          </p>
+        </div>
+        <a href="#search-and-filter" class="alert-btn">Check ID Cards <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       6. UNIVERSITY SCHOOLS & DEPARTMENTS SELECTOR
+       ========================================================================= -->
+  <section class="section bg-subtle" id="schools-section">
+    <div class="container">
+      <div class="section-title-header text-center">
+        <span class="section-tag"><i class="fa-solid fa-building-columns"></i> Campus Departments</span>
+        <h2 class="section-heading">Browse Lost & Found by School</h2>
+        <p class="section-subheading">Select your faculty block or school to filter listings directly associated with your department.</p>
+      </div>
+
+      <div class="schools-cards-grid">
+        <!-- 1. Engineering -->
+        <div class="school-card" data-school="School of Engineering">
+          <div class="school-img-wrap">
+            <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&auto=format&fit=crop&q=80" alt="School of Engineering" loading="lazy">
+            <span class="school-badge-tag"><i class="fa-solid fa-microchip"></i> Block A & E</span>
+          </div>
+          <div class="school-card-body">
+            <h4>School of Engineering</h4>
+            <p>B.Tech, M.Tech, CSE, ME, Civil, Robotics, & Innovation Labs.</p>
+          </div>
+          <div class="school-card-action">
+            <span class="school-select-btn">View Reports <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <!-- 2. Management -->
+        <div class="school-card" data-school="School of Management">
+          <div class="school-img-wrap">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80" alt="School of Management" loading="lazy">
+            <span class="school-badge-tag"><i class="fa-solid fa-briefcase"></i> Block B</span>
+          </div>
+          <div class="school-card-body">
+            <h4>School of Management</h4>
+            <p>MBA, BBA, B.Com (Hons), Finance Labs & Conference Suites.</p>
+          </div>
+          <div class="school-card-action">
+            <span class="school-select-btn">View Reports <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <!-- 3. Computer Applications -->
+        <div class="school-card" data-school="School of Computer Applications">
+          <div class="school-img-wrap">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&auto=format&fit=crop&q=80" alt="School of Computer Applications" loading="lazy">
+            <span class="school-badge-tag"><i class="fa-solid fa-laptop-code"></i> Block C</span>
+          </div>
+          <div class="school-card-body">
+            <h4>Computer Applications</h4>
+            <p>BCA, MCA, Cloud & AI practical computing centers.</p>
+          </div>
+          <div class="school-card-action">
+            <span class="school-select-btn">View Reports <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <!-- 4. Pharmacy -->
+        <div class="school-card" data-school="School of Pharmacy">
+          <div class="school-img-wrap">
+            <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&auto=format&fit=crop&q=80" alt="School of Pharmacy" loading="lazy">
+            <span class="school-badge-tag"><i class="fa-solid fa-capsules"></i> Block D</span>
+          </div>
+          <div class="school-card-body">
+            <h4>School of Pharmacy</h4>
+            <p>B.Pharm, M.Pharm, Pharmaceutics & Research Labs.</p>
+          </div>
+          <div class="school-card-action">
+            <span class="school-select-btn">View Reports <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <!-- 5. Legal Studies (Law) -->
+        <div class="school-card" data-school="School of Law">
+          <div class="school-img-wrap">
+            <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&auto=format&fit=crop&q=80" alt="School of Law" loading="lazy">
+            <span class="school-badge-tag"><i class="fa-solid fa-scale-balanced"></i> Block D Moot</span>
+          </div>
+          <div class="school-card-body">
+            <h4>School of Legal Studies</h4>
+            <p>BA-LLB, BBA-LLB, LLM, Moot Courtrooms & Legal Aid Clinic.</p>
+          </div>
+          <div class="school-card-action">
+            <span class="school-select-btn">View Reports <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <!-- 6. Dental Sciences -->
+        <div class="school-card" data-school="School of Dental Sciences">
+          <div class="school-img-wrap">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&auto=format&fit=crop&q=80" alt="Dental Sciences" loading="lazy">
+            <span class="school-badge-tag"><i class="fa-solid fa-tooth"></i> BBDCODS Block</span>
+          </div>
+          <div class="school-card-body">
+            <h4>Dental Sciences</h4>
+            <p>BDS, MDS, Dental Hospital OTs, Labs & Clinical Units.</p>
+          </div>
+          <div class="school-card-action">
+            <span class="school-select-btn">View Reports <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <!-- 7. Architecture -->
+        <div class="school-card" data-school="School of Architecture & Planning">
+          <div class="school-img-wrap">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&auto=format&fit=crop&q=80" alt="School of Architecture" loading="lazy">
+            <span class="school-badge-tag"><i class="fa-solid fa-compass-drafting"></i> Design Studios</span>
+          </div>
+          <div class="school-card-body">
+            <h4>Architecture & Planning</h4>
+            <p>B.Arch, Urban Planning studios & Model workshops.</p>
+          </div>
+          <div class="school-card-action">
+            <span class="school-select-btn">View Reports <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <!-- 8. Basic Sciences -->
+        <div class="school-card" data-school="School of Basic Sciences">
+          <div class="school-img-wrap">
+            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&auto=format&fit=crop&q=80" alt="School of Basic Sciences" loading="lazy">
+            <span class="school-badge-tag"><i class="fa-solid fa-flask-vial"></i> Science Wing</span>
+          </div>
+          <div class="school-card-body">
+            <h4>School of Basic Sciences</h4>
+            <p>B.Sc, M.Sc, Physics, Chemistry, Maths & Bio Labs.</p>
+          </div>
+          <div class="school-card-action">
+            <span class="school-select-btn">View Reports <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <!-- 9. Humanities & Hotel Management -->
+        <div class="school-card" data-school="School of Humanities">
+          <div class="school-img-wrap">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&auto=format&fit=crop&q=80" alt="Humanities & Hotel Mgmt" loading="lazy">
+            <span class="school-badge-tag"><i class="fa-solid fa-utensils"></i> BHMCT Block</span>
+          </div>
+          <div class="school-card-body">
+            <h4>Humanities & Hotel Mgmt</h4>
+            <p>BA (JMC), BHMCT, Culinary Kitchens & Media Studio.</p>
+          </div>
+          <div class="school-card-action">
+            <span class="school-select-btn">View Reports <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <!-- 10. Central Admin & Common Amenities -->
+        <div class="school-card" data-school="Other Departments">
+          <div class="school-img-wrap">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=600&auto=format&fit=crop&q=80" alt="Central Administration" loading="lazy">
+            <span class="school-badge-tag"><i class="fa-solid fa-landmark"></i> Main Admin Block</span>
+          </div>
+          <div class="school-card-body">
+            <h4>Central Admin & Facilities</h4>
+            <p>Central Library, Proctor Office, Sports Stadium & Mess.</p>
+          </div>
+          <div class="school-card-action">
+            <span class="school-select-btn">View Reports <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       7. ITEM CATEGORIES (QUICK BROWSE)
+       ========================================================================= -->
+  <section class="section" id="categories-section">
+    <div class="container">
+      <div class="section-title-header text-center">
+        <span class="section-tag"><i class="fa-solid fa-shapes"></i> Browse by Category</span>
+        <h2 class="section-heading">Explore Misplaced Valuables</h2>
+        <p class="section-subheading">Click any card below to quickly filter our campus database by category.</p>
+      </div>
+
+      <div class="categories-grid">
+        <div class="category-card" data-category="ID Cards">
+          <div class="cat-icon-circle"><i class="fa-solid fa-id-card"></i></div>
+          <div>
+            <h4>Student ID Cards & Passes</h4>
+            <span>Smart IDs, Library Cards, Bus Passes</span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="Electronics">
+          <div class="cat-icon-circle"><i class="fa-solid fa-calculator"></i></div>
+          <div>
+            <h4>Electronics & Scientific Tools</h4>
+            <span>Casio Calculators, Earbuds, Watches, Phones</span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="Laptop / Chargers">
+          <div class="cat-icon-circle"><i class="fa-solid fa-laptop"></i></div>
+          <div>
+            <h4>Laptops & Power Adapters</h4>
+            <span>Type-C Chargers, Dell/HP Adapters, Mice</span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="Accessories">
+          <div class="cat-icon-circle"><i class="fa-solid fa-wallet"></i></div>
+          <div>
+            <h4>Wallets & Personal Belongings</h4>
+            <span>Purses, Metro Smart Cards, Driving Licenses</span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="Bags">
+          <div class="cat-icon-circle"><i class="fa-solid fa-bag-shopping"></i></div>
+          <div>
+            <h4>Bags, Backpacks & Pouches</h4>
+            <span>Wildcraft, American Tourister, Pencil Pouches</span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="Keys">
+          <div class="cat-icon-circle"><i class="fa-solid fa-key"></i></div>
+          <div>
+            <h4>Bike & Room Keys</h4>
+            <span>Vehicle keys, Hostel room keys with BBD tags</span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="Books / Notes">
+          <div class="cat-icon-circle"><i class="fa-solid fa-book-open"></i></div>
+          <div>
+            <h4>Books, Registers & Practical Files</h4>
+            <span>Lab manuals, Assignment files, Drafters</span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="Other">
+          <div class="cat-icon-circle"><i class="fa-solid fa-bottle-water"></i></div>
+          <div>
+            <h4>Water Bottles & Thermos Flasks</h4>
+            <span>Milton, Tupperware steel insulated bottles</span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="Other">
+          <div class="cat-icon-circle"><i class="fa-solid fa-glasses"></i></div>
+          <div>
+            <h4>Spectacles & Eyewear</h4>
+            <span>Reading glasses, Lenskart boxes, Sunglasses</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       8. REPORT LOST ITEM FORM
+       ========================================================================= -->
+  <section class="section bg-subtle" id="report-lost">
+    <div class="container">
+      <div class="form-container-card card-lost-theme">
+        <div class="form-header-bar">
+          <div class="form-header-title">
+            <span class="badge-lost-mini"><i class="fa-solid fa-circle-exclamation"></i> Immediate Broadcast</span>
+            <h2>Report a Lost Belonging</h2>
+            <p>Fill out the form below. Your report will be instantly distributed to campus security counters and published on the live feed.</p>
+          </div>
+          <div class="form-badge-icon"><i class="fa-solid fa-bullhorn"></i></div>
+        </div>
+
+        <form id="form-report-lost">
+          <div class="form-grid-2">
+            <div class="form-group full-span">
+              <label for="lost-name">Item Name & Brand <span class="req">*</span></label>
+              <input type="text" id="lost-name" class="form-input" placeholder="e.g. Casio Scientific Calculator FX-991EX (Black)" required>
+              <span class="input-hint">Include brand name, model, color, or distinctive features.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="lost-category">Item Category <span class="req">*</span></label>
+              <select id="lost-category" class="form-input" required>
+                <option value="Electronics">Electronics & Gadgets</option>
+                <option value="ID Cards">ID Cards & Passes</option>
+                <option value="Laptop / Chargers">Laptop / Chargers</option>
+                <option value="Accessories">Accessories & Wallets</option>
+                <option value="Bags">Bags & Backpacks</option>
+                <option value="Keys">Keys & Keychains</option>
+                <option value="Books / Notes">Books & Files</option>
+                <option value="Other">Other Miscellaneous</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="lost-school">Department / School Associated <span class="req">*</span></label>
+              <select id="lost-school" class="form-input" required>
+                <option value="School of Engineering">School of Engineering</option>
+                <option value="School of Computer Applications">School of Computer Applications</option>
+                <option value="School of Management">School of Management</option>
+                <option value="School of Pharmacy">School of Pharmacy</option>
+                <option value="School of Law">School of Legal Studies (Law)</option>
+                <option value="School of Dental Sciences">School of Dental Sciences</option>
+                <option value="School of Architecture & Planning">School of Architecture & Planning</option>
+                <option value="School of Basic Sciences">School of Basic Sciences</option>
+                <option value="School of Humanities">School of Humanities</option>
+                <option value="Other Departments">Other Departments & Central Admin</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="lost-date">Date Lost <span class="req">*</span></label>
+              <input type="date" id="lost-date" class="form-input" required>
+            </div>
+
+            <div class="form-group">
+              <label for="lost-location">Approximate Campus Location <span class="req">*</span></label>
+              <input type="text" id="lost-location" class="form-input" placeholder="e.g. Block C Computer Lab 304 or Central Canteen" required>
+            </div>
+
+            <div class="form-group full-span">
+              <label for="lost-description">Detailed Description & Distinctive Marks <span class="req">*</span></label>
+              <textarea id="lost-description" class="form-input" rows="3" placeholder="Provide scratches, stickers, serial numbers, pouch color, or contents to verify your ownership..." required></textarea>
+            </div>
+
+            <!-- Upload Box -->
+            <div class="form-group full-span">
+              <label>Photo or Reference Image (Optional)</label>
+              <div class="image-dropzone-box" id="lost-dropzone">
+                <input type="file" id="lost-image-input" class="hidden-file-input" accept="image/*">
+                <div class="dropzone-empty" id="lost-dropzone-empty">
+                  <i class="fa-solid fa-cloud-arrow-up"></i>
+                  <p>Click or Drag Image Here to Upload</p>
+                  <span>PNG, JPG, WEBP up to 5MB</span>
+                </div>
+                <div class="dropzone-preview hidden" id="lost-dropzone-preview">
+                  <img id="lost-preview-img" src="" alt="Preview">
+                  <button type="button" class="btn-remove-img" id="lost-remove-img"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+              </div>
+              <div class="sample-chips-bar">
+                <span>Quick Sample Presets:</span>
+                <button type="button" class="sample-chip" data-target="lost" data-img="https://images.unsplash.com/photo-1594980596870-8aa52a78d8cd?w=600">Casio Calculator</button>
+                <button type="button" class="sample-chip" data-target="lost" data-img="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600">Laptop Charger</button>
+                <button type="button" class="sample-chip" data-target="lost" data-img="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600">Boat Earbuds</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="lost-contact-name">Your Full Name <span class="req">*</span></label>
+              <input type="text" id="lost-contact-name" class="form-input" placeholder="e.g. Aditya Gupta" required>
+            </div>
+
+            <div class="form-group">
+              <label for="lost-contact-email">BBD Official / Personal Email <span class="req">*</span></label>
+              <input type="email" id="lost-contact-email" class="form-input" placeholder="e.g. aditya.mca24@bbdu.ac.in" required>
+            </div>
+
+            <div class="form-group full-span">
+              <label for="lost-contact-phone">WhatsApp / Contact Number <span class="req">*</span></label>
+              <input type="tel" id="lost-contact-phone" class="form-input" placeholder="+91 98765 43210" required>
+            </div>
+          </div>
+
+          <div class="form-actions-bar">
+            <button type="submit" class="btn btn-navy-solid btn-lg">
+              <i class="fa-solid fa-paper-plane"></i> Publish Lost Item Broadcast
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       9. REPORT FOUND ITEM FORM
+       ========================================================================= -->
+  <section class="section" id="report-found">
+    <div class="container">
+      <div class="form-container-card card-found-theme">
+        <div class="form-header-bar">
+          <div class="form-header-title">
+            <span class="badge-found-mini"><i class="fa-solid fa-hand-holding-heart"></i> Good Samaritan Desk</span>
+            <h2>Report a Recovered / Found Item</h2>
+            <p>Thank you for helping keep BBD honest and trustworthy. Log where you found the item and where it is currently deposited.</p>
+          </div>
+          <div class="form-badge-icon found-icon"><i class="fa-solid fa-shield-heart"></i></div>
+        </div>
+
+        <form id="form-report-found">
+          <div class="form-grid-2">
+            <div class="form-group full-span">
+              <label for="found-name">Found Item Name <span class="req">*</span></label>
+              <input type="text" id="found-name" class="form-input" placeholder="e.g. Wildcraft Black Leather Wallet with Metro Card" required>
+            </div>
+
+            <div class="form-group">
+              <label for="found-category">Category <span class="req">*</span></label>
+              <select id="found-category" class="form-input" required>
+                <option value="ID Cards">ID Cards & Passes</option>
+                <option value="Electronics">Electronics & Gadgets</option>
+                <option value="Laptop / Chargers">Laptop / Chargers</option>
+                <option value="Accessories">Accessories & Wallets</option>
+                <option value="Bags">Bags & Backpacks</option>
+                <option value="Keys">Keys & Keychains</option>
+                <option value="Books / Notes">Books & Files</option>
+                <option value="Other">Other Items</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="found-school">Campus Zone / School <span class="req">*</span></label>
+              <select id="found-school" class="form-input" required>
+                <option value="School of Engineering">School of Engineering</option>
+                <option value="School of Computer Applications">School of Computer Applications</option>
+                <option value="School of Management">School of Management</option>
+                <option value="School of Pharmacy">School of Pharmacy</option>
+                <option value="School of Law">School of Legal Studies (Law)</option>
+                <option value="School of Dental Sciences">School of Dental Sciences</option>
+                <option value="School of Architecture & Planning">School of Architecture & Planning</option>
+                <option value="School of Basic Sciences">School of Basic Sciences</option>
+                <option value="School of Humanities">School of Humanities</option>
+                <option value="Other Departments">Other Departments & Central Admin</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="found-date">Date Found <span class="req">*</span></label>
+              <input type="date" id="found-date" class="form-input" required>
+            </div>
+
+            <div class="form-group">
+              <label for="found-location">Exact Location Found <span class="req">*</span></label>
+              <input type="text" id="found-location" class="form-input" placeholder="e.g. Central Library 1st Floor Reading Room" required>
+            </div>
+
+            <div class="form-group full-span">
+              <label for="found-custody">Where is the item currently deposited? <span class="req">*</span></label>
+              <input type="text" id="found-custody" class="form-input" placeholder="e.g. Handed over to Library Front Counter 2 / Chief Proctor Office / With Finder" required>
+              <span class="input-hint">For security, students are encouraged to deposit high-value items at the Chief Proctor's office or nearest security gate cabin.</span>
+            </div>
+
+            <div class="form-group full-span">
+              <label for="found-description">Description of Item <span class="req">*</span></label>
+              <textarea id="found-description" class="form-input" rows="3" placeholder="State visible details (keep sensitive secret keys undisclosed for claimant verification)..." required></textarea>
+            </div>
+
+            <!-- Upload Box -->
+            <div class="form-group full-span">
+              <label>Item Photograph (Recommended)</label>
+              <div class="image-dropzone-box" id="found-dropzone">
+                <input type="file" id="found-image-input" class="hidden-file-input" accept="image/*">
+                <div class="dropzone-empty" id="found-dropzone-empty">
+                  <i class="fa-solid fa-camera"></i>
+                  <p>Upload Photo of Found Item</p>
+                  <span>Helps legitimate owners recognize it faster</span>
+                </div>
+                <div class="dropzone-preview hidden" id="found-dropzone-preview">
+                  <img id="found-preview-img" src="" alt="Found Preview">
+                  <button type="button" class="btn-remove-img" id="found-remove-img"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+              </div>
+              <div class="sample-chips-bar">
+                <span>Quick Presets:</span>
+                <button type="button" class="sample-chip" data-target="found" data-img="https://images.unsplash.com/photo-1589330694653-dad6ef49ca60?w=600">Student ID Card</button>
+                <button type="button" class="sample-chip" data-target="found" data-img="https://images.unsplash.com/photo-1627123424574-724758594e93?w=600">Leather Wallet</button>
+                <button type="button" class="sample-chip" data-target="found" data-img="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600">Navy Backpack</button>
+                <button type="button" class="sample-chip" data-target="found" data-img="https://images.unsplash.com/photo-1582139329536-e7284fece509?w=600">Honda Key Bunch</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="found-contact-name">Finder / Staff In-Charge Name <span class="req">*</span></label>
+              <input type="text" id="found-contact-name" class="form-input" placeholder="e.g. Rohan Sharma (Library Asst.)" required>
+            </div>
+
+            <div class="form-group">
+              <label for="found-contact-email">Contact Email <span class="req">*</span></label>
+              <input type="email" id="found-contact-email" class="form-input" placeholder="e.g. library.desk@bbdu.ac.in" required>
+            </div>
+
+            <div class="form-group full-span">
+              <label for="found-contact-phone">Contact Phone / Extension</label>
+              <input type="tel" id="found-contact-phone" class="form-input" placeholder="+91 522 6196222">
+            </div>
+          </div>
+
+          <div class="form-actions-bar">
+            <button type="submit" class="btn btn-sky-solid btn-lg">
+              <i class="fa-solid fa-check-double"></i> Submit Found Item Record
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       10. STUDENT GRIEVANCE & COMPLAINT PORTAL
+       ========================================================================= -->
+  <section class="section bg-subtle" id="complaint-section">
+    <div class="container">
+      <div class="section-title-header text-center">
+        <span class="section-tag"><i class="fa-solid fa-scale-balanced"></i> Proctorial Oversight</span>
+        <h2 class="section-heading">Student Grievance & Escalation Desk</h2>
+        <p class="section-subheading">Encountered an unverified claim, lost property custody dispute, or unhelpful security personnel? Lodge a formal complaint with the BBD Chief Proctorial Board.</p>
+      </div>
+
+      <div class="complaints-split-layout">
+        <!-- Complaint Form -->
+        <div class="complaint-form-wrapper">
+          <div class="complaint-card-head">
+            <h3><i class="fa-solid fa-file-pen text-accent"></i> Lodge Official Student Grievance</h3>
+            <p>Every grievance is assigned a unique reference ID and tracked transparently until verified resolution.</p>
+          </div>
+
+          <form id="bbd-complaint-form">
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="cmp-name">Student Full Name <span class="req">*</span></label>
+                <input type="text" id="cmp-name" class="form-input" placeholder="e.g. Vikas Pandey" required>
+              </div>
+
+              <div class="form-group">
+                <label for="cmp-id">Student Roll No / ERP ID <span class="req">*</span></label>
+                <input type="text" id="cmp-id" class="form-input" placeholder="e.g. BBDU2024-ENG-089" required>
+              </div>
+
+              <div class="form-group">
+                <label for="cmp-school">School / Faculty <span class="req">*</span></label>
+                <select id="cmp-school" class="form-input" required>
+                  <option value="School of Engineering">School of Engineering</option>
+                  <option value="School of Computer Applications">School of Computer Applications</option>
+                  <option value="School of Management">School of Management</option>
+                  <option value="School of Pharmacy">School of Pharmacy</option>
+                  <option value="School of Law">School of Legal Studies (Law)</option>
+                  <option value="School of Dental Sciences">School of Dental Sciences</option>
+                  <option value="Other Departments">Other Departments</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="cmp-category">Grievance Nature <span class="req">*</span></label>
+                <select id="cmp-category" class="form-input" required>
+                  <option value="Lost Item Not Found">Lost Item Not Handed Over by Custody Desk</option>
+                  <option value="Suspicious Claim">Suspicious Claim / False Ownership Attempt</option>
+                  <option value="Security Misconduct">Security Desk Non-cooperation</option>
+                  <option value="CCTV Footage Request">CCTV Footage Examination Request</option>
+                  <option value="Other">Other Proctorial Assistance</option>
+                </select>
+              </div>
+
+              <div class="form-group full-span">
+                <label for="cmp-related">Related Lost & Found Item / Reference # (If Any)</label>
+                <input type="text" id="cmp-related" class="form-input" placeholder="e.g. Casio Calculator (Report #BBD-LF-102) or Titan Watch">
+              </div>
+
+              <div class="form-group full-span">
+                <label for="cmp-desc">Detailed Grievance Statement <span class="req">*</span></label>
+                <textarea id="cmp-desc" class="form-input" rows="4" placeholder="Explain the full issue chronologically including dates, campus locations, and staff spoken with..." required></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="cmp-email">Email Address <span class="req">*</span></label>
+                <input type="email" id="cmp-email" class="form-input" placeholder="vikas.p@bbdu.ac.in" required>
+              </div>
+
+              <div class="form-group">
+                <label for="cmp-phone">Mobile Number <span class="req">*</span></label>
+                <input type="tel" id="cmp-phone" class="form-input" placeholder="+91 97920 11223" required>
+              </div>
+            </div>
+
+            <div class="form-actions-bar">
+              <button type="submit" class="btn btn-navy-solid btn-lg">
+                <i class="fa-solid fa-shield-check"></i> Register Formal Complaint
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Tracking Column -->
+        <div id="track-complaint">
+          <div class="track-card">
+            <div class="track-card-head">
+              <i class="fa-solid fa-magnifying-glass-chart"></i>
+              <h3>Track Complaint Status</h3>
+            </div>
+            <p class="track-card-sub">Enter your Complaint ID (e.g. <code>BBD-CMP-101</code> or <code>BBD-CMP-102</code>) to check live proctorial investigation notes.</p>
+
+            <form id="track-status-form" class="track-search-box">
+              <input type="text" id="track-id-input" placeholder="Enter BBD-CMP-XXX" value="BBD-CMP-101" required>
+              <button type="submit" class="btn btn-sky-solid btn-sm">Track</button>
+            </form>
+
+            <div class="track-result-box" id="track-result-box">
+              <div class="track-initial-state text-center">
+                <i class="fa-solid fa-circle-info text-accent" style="font-size:1.5rem; margin-bottom:6px;"></i>
+                <p>Click "Track" or search a complaint ID above to view the 3-step progress pipeline.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Lifecycle Box -->
+          <div class="complaint-process-card">
+            <h4><i class="fa-solid fa-timeline"></i> Resolution Lifecycle</h4>
+            <div class="lifecycle-steps">
+              <div class="l-step">
+                <span class="l-num">1</span>
+                <div>
+                  <strong>Automated Intake & Proctor Notification</strong>
+                  <small>Recorded on university server & notified to discipline team.</small>
+                </div>
+              </div>
+              <div class="l-step">
+                <span class="l-num">2</span>
+                <div>
+                  <strong>Investigation & Security Check</strong>
+                  <small>CCTV footage verification & custodian statement recorded.</small>
+                </div>
+              </div>
+              <div class="l-step">
+                <span class="l-num">3</span>
+                <div>
+                  <strong>Safe Handover & Formal Closure</strong>
+                  <small>Owner receives item upon biometric or ERP ID verification.</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       11. CAMPUS LOCATIONS & RECOVERY DESKS
+       ========================================================================= -->
+  <section class="section" id="locations-section">
+    <div class="container">
+      <div class="section-title-header text-center">
+        <span class="section-tag"><i class="fa-solid fa-map-location-dot"></i> Designated Campus Desks</span>
+        <h2 class="section-heading">Where to Deposit or Claim Items</h2>
+        <p class="section-subheading">BBD University maintains 24/7 guarded lost & found property custody lockers across key campus zones.</p>
+      </div>
+
+      <div class="locations-cards-grid">
+        <div class="location-item-card" data-location="Library">
+          <div class="loc-img-wrap">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=600&auto=format&fit=crop&q=80" alt="Central Library" loading="lazy">
+            <span class="loc-badge">Primary Desk</span>
+          </div>
+          <div class="loc-card-body">
+            <h4>Dr. Akhilesh Das Gupta Central Library</h4>
+            <p>Ground floor circulation counter and 1st floor reading reference desk. All books, calculators, and IDs found in library are cataloged here.</p>
+            <div class="loc-desk-info"><i class="fa-solid fa-clock"></i> Mon-Sat: 8:30 AM &ndash; 8:00 PM</div>
+          </div>
+        </div>
+
+        <div class="location-item-card" data-location="Block A">
+          <div class="loc-img-wrap">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=600&auto=format&fit=crop&q=80" alt="Block A Engineering" loading="lazy">
+            <span class="loc-badge">Engineering Wing</span>
+          </div>
+          <div class="loc-card-body">
+            <h4>Engineering Block A Security Cabin</h4>
+            <p>Main entrance lobby control post. Dedicated locker for drafters, lab aprons, backpacks, and mechanical workshop items.</p>
+            <div class="loc-desk-info"><i class="fa-solid fa-shield-halved"></i> 24/7 Security Officer on Duty</div>
+          </div>
+        </div>
+
+        <div class="location-item-card" data-location="Canteen">
+          <div class="loc-img-wrap">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&auto=format&fit=crop&q=80" alt="Central Canteen" loading="lazy">
+            <span class="loc-badge">Food Court</span>
+          </div>
+          <div class="loc-card-body">
+            <h4>Central Canteen & Nescafe Point</h4>
+            <p>Canteen supervisor office adjacent to billing counter. Wallets, earphones, and bottles left on dining tables are deposited daily at 5 PM.</p>
+            <div class="loc-desk-info"><i class="fa-solid fa-mug-hot"></i> 8:00 AM &ndash; 7:30 PM</div>
+          </div>
+        </div>
+
+        <div class="location-item-card" data-location="Parking">
+          <div class="loc-img-wrap">
+            <img src="https://images.unsplash.com/photo-1506521781263-d8422e82f27a?w=600&auto=format&fit=crop&q=80" alt="Campus Main Gate" loading="lazy">
+            <span class="loc-badge">Gate 1 & 2</span>
+          </div>
+          <div class="loc-card-body">
+            <h4>Main Gate 1 & 2 Security Command</h4>
+            <p>Chief gate control rooms. Vehicle keys, helmets, bus passes, and umbrellas found in parking zones are registered here.</p>
+            <div class="loc-desk-info"><i class="fa-solid fa-tower-observation"></i> 24/7 Campus Entry Guard</div>
+          </div>
+        </div>
+
+        <div class="location-item-card" data-location="Sports">
+          <div class="loc-img-wrap">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&auto=format&fit=crop&q=80" alt="Sports Stadium" loading="lazy">
+            <span class="loc-badge">Sports Complex</span>
+          </div>
+          <div class="loc-card-body">
+            <h4>Dr. BBD National Stadium & Gym</h4>
+            <p>Sports office in gymnasium corridor. Sports kits, fitness bands, water flasks, and tracksuits left on football ground / courts.</p>
+            <div class="loc-desk-info"><i class="fa-solid fa-medal"></i> 6:00 AM &ndash; 7:00 PM</div>
+          </div>
+        </div>
+
+        <div class="location-item-card" data-location="Block C">
+          <div class="loc-img-wrap">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&auto=format&fit=crop&q=80" alt="Block C Labs" loading="lazy">
+            <span class="loc-badge">Computer Wing</span>
+          </div>
+          <div class="loc-card-body">
+            <h4>Block C Computer Lab Reception</h4>
+            <p>Lab technician desk (3rd Floor). USB drives, mouse, adapters, and practical notebooks found in programming labs.</p>
+            <div class="loc-desk-info"><i class="fa-solid fa-microchip"></i> Mon-Sat: 9:00 AM &ndash; 5:00 PM</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       12. HOW IT WORKS (4 STEPS)
+       ========================================================================= -->
+  <section class="section bg-subtle" id="how-it-works">
+    <div class="container">
+      <div class="section-title-header text-center">
+        <span class="section-tag"><i class="fa-solid fa-circle-question"></i> Transparent Procedure</span>
+        <h2 class="section-heading">How Safe Recovery Works</h2>
+        <p class="section-subheading">A 4-step verified workflow designed to prevent fraudulent claims and ensure safe property return.</p>
+      </div>
+
+      <div class="how-steps-grid">
+        <div class="how-step-card">
+          <span class="step-num-circle">01</span>
+          <div class="step-icon-wrap"><i class="fa-solid fa-pen-nib"></i></div>
+          <h3>1. Report or Discover</h3>
+          <p>Submit item details with photos, timestamps, and campus location so it immediately reflects in our searchable registry.</p>
+        </div>
+
+        <div class="how-step-card highlight">
+          <span class="step-num-circle">02</span>
+          <div class="step-icon-wrap"><i class="fa-solid fa-vault"></i></div>
+          <h3>2. Custody Deposit</h3>
+          <p>Found property is deposited at the nearest BBD security locker or proctor office to maintain chain of custody.</p>
+        </div>
+
+        <div class="how-step-card">
+          <span class="step-num-circle">03</span>
+          <div class="step-icon-wrap"><i class="fa-solid fa-fingerprint"></i></div>
+          <h3>3. Ownership Verification</h3>
+          <p>The claimant verifies identity using BBD ERP credentials, password lock verification, or secret distinctive identifiers.</p>
+        </div>
+
+        <div class="how-step-card">
+          <span class="step-num-circle">04</span>
+          <div class="step-icon-wrap"><i class="fa-solid fa-handshake"></i></div>
+          <h3>4. Safe Handover</h3>
+          <p>The item is handed over in presence of proctorial staff with a signed electronic delivery acknowledgment receipt.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       13. STATISTICS BANNER
+       ========================================================================= -->
+  <section class="stats-banner-section" id="stats-banner">
+    <div class="container">
+      <div class="stats-banner-grid">
+        <div class="stat-item">
+          <div class="stat-big-num" data-target="1450">0</div>
+          <div class="stat-banner-label">Valuables Successfully Returned</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-big-num" data-target="3200">0</div>
+          <div class="stat-banner-label">Active Student & Staff Users</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-big-num" data-target="98">0</div>
+          <div class="stat-banner-label">% Verification & Resolution Rate</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-big-num" data-target="10">0</div>
+          <div class="stat-banner-label">Connected Academic School Blocks</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       14. SAFETY & PRIVACY SECTION
+       ========================================================================= -->
+  <section class="section" id="guidelines-section">
+    <div class="container">
+      <div class="safety-banner-card">
+        <div class="safety-card-head">
+          <i class="fa-solid fa-user-shield safety-main-icon"></i>
+          <div>
+            <span class="safety-tag">Safe Recovery Protocol</span>
+            <h2>University Anti-Fraud & Privacy Guidelines</h2>
+            <p>BBD University strictly enforces student data security and ownership transparency.</p>
+          </div>
+        </div>
+
+        <div class="safety-points-grid">
+          <div class="safety-point-item">
+            <div class="safe-icon-circle"><i class="fa-solid fa-lock"></i></div>
+            <div>
+              <h4>Private Contact Masking</h4>
+              <p>Direct personal mobile numbers are kept masked until student identity is verified via institutional email.</p>
+            </div>
+          </div>
+
+          <div class="safety-point-item">
+            <div class="safe-icon-circle"><i class="fa-solid fa-address-card"></i></div>
+            <div>
+              <h4>Mandatory ID Card Check</h4>
+              <p>No item will be released from any campus desk without physically presenting your valid BBD Smart ID card.</p>
+            </div>
+          </div>
+
+          <div class="safety-point-item">
+            <div class="safe-icon-circle"><i class="fa-solid fa-video"></i></div>
+            <div>
+              <h4>CCTV Surveillance Zone</h4>
+              <p>All handover counters are under 24/7 high-definition CCTV monitoring linked to the central control room.</p>
+            </div>
+          </div>
+
+          <div class="safety-point-item">
+            <div class="safe-icon-circle"><i class="fa-solid fa-gavel"></i></div>
+            <div>
+              <h4>Zero Tolerance for False Claims</h4>
+              <p>Attempting to claim belongings of others will lead to immediate disciplinary suspension by the Proctorial Board.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       15. STUDENT TESTIMONIALS
+       ========================================================================= -->
+  <section class="section bg-subtle" id="testimonials-section">
+    <div class="container">
+      <div class="section-title-header text-center">
+        <span class="section-tag"><i class="fa-solid fa-star"></i> Student Voices</span>
+        <h2 class="section-heading">Recent Recovery Stories</h2>
+        <p class="section-subheading">Hear from BBD students who recovered their essential devices and documents via this portal.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "I left my Casio ClassWiz calculator in Block C lab right before my mid-semester exam. Logged a report here and within 2 hours, the lab technician contacted me. Lifesaver portal!"
+          </p>
+          <div class="student-profile-block">
+            <div class="profile-avatar avatar-1">AG</div>
+            <div class="profile-info">
+              <strong>Aditya Gupta</strong>
+              <span>MCA 2nd Year &bull; Roll #123045</span>
+              <span class="school-tag">School of Computer Applications</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "Lost my wallet with my metro smart card and hostel pass in the canteen. A management student deposited it at the Proctor office and I got it back safely with all cash intact."
+          </p>
+          <div class="student-profile-block">
+            <div class="profile-avatar avatar-2">RS</div>
+            <div class="profile-info">
+              <strong>Riya Singh</strong>
+              <span>B.Tech CSE 3rd Year</span>
+              <span class="school-tag">School of Engineering</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "Filed a grievance when a guard didn't check the sports complex lockers. The Proctorial team intervened within 24 hours and located my watch. Highly transparent process!"
+          </p>
+          <div class="student-profile-block">
+            <div class="profile-avatar avatar-3">VP</div>
+            <div class="profile-info">
+              <strong>Vikas Pandey</strong>
+              <span>B.Pharm 4th Year</span>
+              <span class="school-tag">School of Pharmacy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       16. CONTACT & PROCTORIAL BOARD DIRECTORY
+       ========================================================================= -->
+  <section class="section" id="contact-section">
+    <div class="container">
+      <div class="section-title-header text-center">
+        <span class="section-tag"><i class="fa-solid fa-phone-volume"></i> Emergency & Proctor Directory</span>
+        <h2 class="section-heading">Contact Campus Officials</h2>
+        <p class="section-subheading">Get in touch with university security coordinators, proctorial officers, and student welfare desks.</p>
+      </div>
+
+      <div class="quick-actions-grid">
+        <div class="quick-action-card card-find">
+          <div class="quick-card-icon-wrap"><i class="fa-solid fa-shield-halved"></i></div>
+          <span class="action-mini-tag">Emergency Command</span>
+          <h3 class="quick-card-title">Chief Security Control</h3>
+          <p class="quick-card-desc">Main campus security gate cabin for immediate theft reporting and gate lock inquiries.</p>
+          <div class="quick-card-foot"><a href="tel:+915226196111">+91 522 6196111</a></div>
+        </div>
+
+        <div class="quick-action-card card-lost">
+          <div class="quick-card-icon-wrap"><i class="fa-solid fa-building-user"></i></div>
+          <span class="action-mini-tag">Discipline Cell</span>
+          <h3 class="quick-card-title">Chief Proctor Office</h3>
+          <p class="quick-card-desc">Administrative block (Room 102). Inquiries regarding escalated grievances and disputed claims.</p>
+          <div class="quick-card-foot"><a href="mailto:proctor@bbdu.ac.in">proctor@bbdu.ac.in</a></div>
+        </div>
+
+        <div class="quick-action-card card-found">
+          <div class="quick-card-icon-wrap"><i class="fa-solid fa-book-bookmark"></i></div>
+          <span class="action-mini-tag">Central Repository</span>
+          <h3 class="quick-card-title">Central Library Desk</h3>
+          <p class="quick-card-desc">Circulation department and ID card verification counter at Dr. Akhilesh Das Gupta Library.</p>
+          <div class="quick-card-foot"><a href="tel:+915226196222">+91 522 6196222</a></div>
+        </div>
+
+        <div class="quick-action-card card-complaint">
+          <div class="quick-card-icon-wrap"><i class="fa-solid fa-headset"></i></div>
+          <span class="action-mini-tag">ERP & IT Help</span>
+          <h3 class="quick-card-title">Student IT Cell</h3>
+          <p class="quick-card-desc">BBD student portal technical support, login help, and digital verification credentials.</p>
+          <div class="quick-card-foot"><a href="mailto:ithelpdesk@bbdu.ac.in">ithelpdesk@bbdu.ac.in</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       17. SITE FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main-layout">
+        <div>
+          <img src="bbd-logo-white.svg" alt="BBD University" class="footer-logo" onerror="this.src='bbd-logo.svg'">
+          <h3 class="footer-portal-title">Babu Banarasi Das University</h3>
+          <span class="footer-portal-sub">Central Lost & Found and Student Grievance Portal</span>
+          <p class="footer-desc">
+            A secure institutional initiative by BBD University, Lucknow, facilitating safe handover of misplaced personal belongings and prompt grievance resolution.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://bbdu.ac.in" target="_blank" title="BBDU Official Website"><i class="fa-solid fa-globe"></i></a>
+            <a href="https://facebook.com" target="_blank" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://instagram.com" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Portals</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#search-and-filter">Live Item Feed</a></li>
+            <li><a href="#report-lost">Report Lost Belonging</a></li>
+            <li><a href="#report-found">Report Found Item</a></li>
+            <li><a href="#complaint-section">Student Grievance Cell</a></li>
+            <li><a href="#track-complaint">Track Grievance Status</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Campus Schools</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#schools-section">School of Engineering</a></li>
+            <li><a href="#schools-section">Computer Applications</a></li>
+            <li><a href="#schools-section">School of Management</a></li>
+            <li><a href="#schools-section">School of Pharmacy</a></li>
+            <li><a href="#schools-section">School of Legal Studies</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Campus Address & Desk</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>BBD City, Faizabad Road (Ayodhya Road), Lucknow, Uttar Pradesh &ndash; 226028</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>Security Control: +91 522 6196111</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>proctor.office@bbdu.ac.in</span>
+          </div>
+          <a href="#complaint-section" class="btn-footer-escalate"><i class="fa-solid fa-shield-halved"></i> Escalate to Proctorial Board</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div class="footer-bottom-inner">
+          <div>
+            &copy; 2026 Babu Banarasi Das University, Lucknow. All Rights Reserved. Student Assistance & Security Portal.
+          </div>
+          <div class="footer-bottom-links">
+            <a href="#guidelines-section">Privacy Policy</a> &bull;
+            <a href="#guidelines-section">Recovery Terms</a> &bull;
+            <a href="#contact-section">Campus Helpdesk</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       18. MODALS & LIGHTBOX
+       ========================================================================= -->
+  <!-- Item Details Modal -->
+  <div class="modal-backdrop hidden" id="item-details-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-header-brand">
+          <i class="fa-solid fa-shield-halved text-accent"></i>
+          <span class="modal-header-title" id="modal-item-id-badge">ITEM DETAILS</span>
+        </div>
+        <button type="button" class="modal-close-btn" id="close-item-modal" aria-label="Close dialog">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-item-body-content">
+        <!-- Rendered dynamically by App.openItemDetailsModal() -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div class="lightbox-overlay hidden" id="lightbox-modal">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close-btn" id="close-lightbox" aria-label="Close image zoom">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="Zoom Image">
+      <div class="lightbox-caption" id="lightbox-caption">BBD Item Image Zoom</div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

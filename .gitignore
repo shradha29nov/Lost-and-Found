@@ -1,0 +1,5 @@
+*.download
+css2
+photo-*
+.DS_Store
+Thumbs.db
